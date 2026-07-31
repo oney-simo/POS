@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory System</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#02F5A1">
+</head>
+<body>
+    
+    
+    
+    
+
+<div class="container">
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="header-top">
+
+            <div>
+                <p class="greeting">KARIBU</p>
+                <h1>Matinde Store</h1>
+            </div>
+
+            <div class="profile">MS</div>
+
+        </div>
+
+    </header>
+    
+    
+    
+
+    <!-- ================= SUMMARY ================= -->
+    <section class="summary">
+
+        <div class="summary-card">
+            <span class="summary-title"><Product></Product>BIDHAA</span>
+            <h2 id="totalProducts">0</h2>
+        </div>
+
+        <div class="summary-card">
+            <span class="summary-title">MZIGO</span>
+            <h2 id="totalStock">0</h2>
+        </div>
+
+        <div class="summary-card">
+            <span class="summary-title">MAUZO</span>
+            <h2 id="todaySales">0</h2>
+        </div>
+
+    </section>
+
+<div class="action-card" onclick="window.location.href='search.html'">
+    <h3>Search</h3>
+    <p>Find products quickly</p>
+</div>
+    <!-- ================= QUICK ACTIONS ================= -->
+    <section class="actions">
+        
+    
+        
+
+        <h2>Quick Actions</h2>
+
+<div class="action-card" onclick="goToProfit()">
+    <h3>Profit</h3>
+    <p>View business profit</p>
+</div>
+
+        <div class="action-grid">
+
+            <div class="action-card" onclick="showAddStock()">
+                <h3>Add Stock</h3>
+                <p>Create or update product.</p>
+            </div>
+
+            <div class="action-card" onclick="showRecordSale()">
+                <h3>Record Sale</h3>
+                <p>Sell products and reduce stock.</p>
+            </div>
+
+            <div class="action-card" onclick="showInventory()">
+                <h3>View Inventory</h3>
+                <p>Check all products.</p>
+            </div>
+
+            <!-- 🔄 REPLACED MODULE -->
+            <div class="action-card" onclick="showDailySales()">
+                <h3>Daily Sales</h3>
+                <p>Track today’s sales summary.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= INVENTORY ================= -->
+    <section class="inventory" id="inventorySection" style="display:none;">
+
+        <h2>Inventory</h2>
+        <div id="inventoryList"></div>
+
+    </section>
+
+    <!-- ================= LOW STOCK ================= -->
+    
+    
+</div>    
+    
+    <section class="low-stock" onclick="showLowStock()">
+
+    <h2>Low Stock Alerts</h2>
+
+    <p id="lowStockCount">No low stock items</p>
+
+</section>
+    
+    
+    <!-- ================= ACTIVITY ================= -->
+    
+
+</div>
+
+<!-- ================= STOCK MODAL ================= -->
+<div class="modal" id="stockModal">
+
+    <div class="modal-content">
+
+        <h2>Add Stock</h2>
+
+        <label>Product Name</label>
+        <input type="text" id="productName">
+
+        <label>Category</label>
+        <input type="text" id="category">
+
+        <label>Buying Price</label>
+        <input type="number" id="buyPrice">
+
+        <label>Selling Price</label>
+        <input type="number" id="sellPrice">
+
+        <label>Quantity</label>
+        <input type="number" id="quantity">
+
+        <div class="modal-buttons">
+            <button onclick="saveStock()">Save</button>
+            <button onclick="closeModal()">Cancel</button>
+        </div>
+
+    </div>
+
+</div>
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <input type="hidden" id="editId">
+
+        <label>Name</label>
+        <input type="text" id="editName">
+
+        <label>Category</label>
+        <input type="text" id="editCategory">
+
+        <label>Buy Price</label>
+        <input type="number" id="editBuy">
+
+        <label>Sell Price</label>
+        <input type="number" id="editSell">
+
+        <label>Quantity</label>
+        <input type="number" id="editQty">
+
+        <div class="modal-buttons">
+            <button onclick="updateProduct()">Update</button>
+            <button onclick="deleteProduct()">Delete</button>
+        </div>
+
+    </div>
+
+</div>
+<!-- ================= SALES MODAL ================= -->
+<div class="modal" id="saleModal">
+
+    <div class="modal-content">
+
+        <h2>Record Sale</h2>
+
+        <label>Product</label>
+        <select id="saleProduct"></select>
+
+        <label>Quantity Sold</label>
+        <input type="number" id="saleQuantity">
+
+        <div class="modal-buttons">
+            <button onclick="saveSale()">Save</button>
+            <button onclick="closeSaleModal()">Cancel</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= DAILY SALES MODAL ================= -->
+<!-- (This uses your JS logic showDailySales() - must be added next step) -->
+
+<div class="action-card" onclick="goToSales()">
+    <h3>Sales History</h3>
+    <p>Open sales module</p>
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+
+</body>
+</html>

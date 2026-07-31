@@ -1,0 +1,48 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+    background: #07191E;
+    color: #fff;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ================= TITLE ================= */
+h1 {
+    color: #02F5A1;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ================= CARDS ================= */
+.card {
+    background: #10262D;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border-left: 3px solid #02F5A1;
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #B8C4C8;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 20px;
+    color: #02F5A1;
+    font-weight: bold;
+}

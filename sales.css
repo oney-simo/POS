@@ -1,0 +1,59 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#07191E;
+    color:#fff;
+}
+
+.container{
+    padding:20px;
+}
+
+header h1{
+    color:#02F5A1;
+}
+
+.summary{
+    display:flex;
+    gap:10px;
+    margin:20px 0;
+}
+
+.card{
+    flex:1;
+    background:#10262D;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    border-top:2px solid #02F5A1;
+}
+
+.card h3{
+    font-size:14px;
+    color:#B8C4C8;
+}
+
+.card p{
+    color:#02F5A1;
+    font-size:20px;
+}
+
+#historyList{
+    margin-top:20px;
+}
+
+.day{
+    background:#10262D;
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+}
+
+.day h3{
+    color:#02F5A1;
+}
+
+.item{
+    font-size:14px;
+    color:#B8C4C8;
+}
